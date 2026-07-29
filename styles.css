@@ -88,3 +88,34 @@ th, td {
 th {
     background: #fff3ff;
 }
+
+/* Dark mode variables and styles */
+body.dark {
+    --accent: #7ab8ff;
+    --text: #e6eef8;
+    --bg: #0f1720;
+}
+
+body.dark {
+    background: linear-gradient(135deg, #0b1220 0%, var(--bg) 100%);
+    color: var(--text);
+}
+
+header.dark, body.dark header {
+    background: linear-gradient(90deg, #1f3a6e, #0066cc);
+}
+
+.dark-toggle {
+    margin-left: 12px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255,255,255,0.12);
+    color: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.dark-toggle[aria-pressed="true"] {
+    background: rgba(255,255,255,0.18);
+}
